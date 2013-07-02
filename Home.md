@@ -63,7 +63,7 @@ Retrieve general user information. Currently limited to users which are not bann
     /api/get_user
 ###### Parameters
 - **k** - api key **(required)**.
-- **u** - specify a user_id to return metadata from.
+- **u** - specify a user_id or an username to return metadata from.
 
 ###### Response
 
