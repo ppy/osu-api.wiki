@@ -19,13 +19,13 @@ You may request an API key from https://osu.ppy.sh/p/api.
 
 ## Beatmap
 
-### /api/get_beatmaps
+### /api/get_beatmaps.php
 
 ##### Overview
 Retrieve general beatmap information. Currently limited to ranked beatmaps.
 
 ###### URL
-    /api/get_beatmaps
+    /api/get_beatmaps.php
 ###### Parameters
 - **k** - api key **(required)**.
 - **since** - return all new beatmaps since this date.
@@ -54,13 +54,13 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 
 ## User
 
-### /api/get_user
+### /api/get_user.php
 
 ##### Overview
 Retrieve general user information. Currently limited to users which are not banned.
 
 ###### URL
-    /api/get_user
+    /api/get_user.php
 ###### Parameters
 - **k** - api key **(required)**.
 - **u** - specify a user_id or an username to return metadata from.
