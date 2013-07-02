@@ -1,1 +1,1 @@
-Welcome to the osu-api wiki!
+documentation coming soon!
