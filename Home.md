@@ -57,7 +57,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 ### /api/get_user
 
 ##### Overview
-Retrieve general user information. Currently limited to users which are not banned.
+Retrieve general user information.
 
 ###### URL
     /api/get_user
@@ -67,7 +67,7 @@ Retrieve general user information. Currently limited to users which are not bann
 
 ###### Response
 
-A JSON list containing user information. Banned users return an empty JSON list ([]).
+A JSON list containing user information.
 
 	[{
 		"user_id" : "1",
