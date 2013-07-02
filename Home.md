@@ -36,7 +36,7 @@ Retrieve general beatmap information. Currently limited to ranked beatmaps.
 A JSON list containing all beatmaps (one per difficulty) matching criteria.
 
 	[{
-		"approved" : 1,                          // 1 = ranked, 2 = approved
+		"approved" : "1",                          // 1 = ranked, 2 = approved
 	    "approved_date" : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
 	    "artist" : "Artist Name",
 	    "beatmap_id" : "252002",                 // beatmap_id is per difficulty
@@ -49,4 +49,38 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	    "title" : "Luxion",
 	    "total_length" : "145",	                  // seconds from first note to last note including breaks
 	    "version" : "Overkill"
+	}]
+
+
+## User
+
+### /api/get_user
+
+##### Overview
+Retrieve general user information. Currently limited to users which are not banned.
+
+###### URL
+    /api/get_user
+###### Parameters
+- **k** - api key **(required)**.
+- **u** - specify a user_id to return metadata from.
+
+###### Response
+
+A JSON list containing user information. Banned users return an empty JSON list ([]).
+
+	[{
+		"user_id" : "1",
+	    "username" : "User name",
+	    "count300" : "1337",                     // Total amount for all ranked and approved beatmaps played
+	    "count100 : "123",                       // Total amount for all ranked and approved beatmaps played
+	    "count50" : "69",                        // Total amount for all ranked and approved beatmaps played
+	    "playcount" : "42",                      // Only counts ranked and approved beatmaps
+	    "ranked_score" : "666666",               // Counts the best individual score on each ranked and approved beatmaps
+	    "total_score" : "4.79106",               // Counts every score on ranked and approved beatmaps
+	    "pp_rank" : "2442",
+	    "level" : "50.5050",
+	    "pp_raw" : "3113",
+	    "accuracy" : "98.1234",
+	    "country" : "DE"
 	}]
