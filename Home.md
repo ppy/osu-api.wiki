@@ -27,7 +27,7 @@ Retrieve general beatmap information. Currently limited to ranked beatmaps.
 ###### URL
     /api/get_beatmaps
 ###### Parameters
-- **k** - api key (**required**).
+- **k** - api key **(required)**.
 - **since** - return all new beatmaps since this date.
 - **s** - specify a beatmapset_id to return metadata from.
 
