@@ -64,6 +64,7 @@ Retrieve general user information.
 ###### Parameters
 - **k** - api key **(required)**.
 - **u** - specify a user_id or an username to return metadata from.
+- **m** - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Equals to 0 if not defined.
 
 ###### Response
 
