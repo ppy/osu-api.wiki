@@ -36,7 +36,7 @@ Retrieve general beatmap information.
 A JSON list containing all beatmaps (one per difficulty) matching criteria.
 
 	[{
-		"approved"         : "1",                   // 1 = ranked, 2 = approved
+		"approved"         : "1",                   // 1 = ranked, 2 = approved, -1 = pending, -2 = graveyard
 		"approved_date"    : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
 		"artist"           : "Artist Name",
 		"beatmap_id"       : "252002",              // beatmap_id is per difficulty
