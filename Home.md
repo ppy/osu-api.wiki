@@ -28,7 +28,7 @@ Retrieve general beatmap information. Currently limited to ranked beatmaps.
     /api/get_beatmaps
 ###### Parameters
 - **k** - api key **(required)**.
-- **since** - return all new beatmaps since this date.
+- **since** - return all new beatmaps since this date; must be a MySQL date.
 - **s** - specify a beatmapset_id to return metadata from.
 
 ###### Response
@@ -63,7 +63,7 @@ Retrieve general user information.
     /api/get_user
 ###### Parameters
 - **k** - api key **(required)**.
-- **u** - specify a user_id or an username to return metadata from.
+- **u** - specify a user_id or a username to return metadata from.
 - **m** - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Equals to 0 if not defined.
 
 ###### Response
