@@ -36,20 +36,21 @@ Retrieve general beatmap information. Currently limited to ranked beatmaps.
 A JSON list containing all beatmaps (one per difficulty) matching criteria.
 
 	[{
-		"approved" : "1",                          // 1 = ranked, 2 = approved
-	    "approved_date" : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
-	    "artist" : "Artist Name",
-	    "beatmap_id" : "252002",                 // beatmap_id is per difficulty
-	    "beatmapset_id" : "93398",               // beatmapset_id groups difficulties into a set
-	    "bpm" : "196",
-	    "creator" : "RikiH_",
-	    "difficultyrating" : "4.79106",          // out of a possible 5
-	    "hit_length" : "113",                    // seconds from first note to last note not including breaks
-	    "source" : "BMS",
-	    "title" : "Luxion",
-	    "total_length" : "145",	                  // seconds from first note to last note including breaks
-	    "version" : "Overkill"
-	}]
+		"approved"         : "1",                   // 1 = ranked, 2 = approved
+		"approved_date"    : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
+		"artist"           : "Artist Name",
+		"beatmap_id"       : "252002",              // beatmap_id is per difficulty
+		"beatmapset_id"    : "93398",               // beatmapset_id groups difficulties into a set
+		"bpm"              : "196",
+		"creator"          : "RikiH_",
+		"difficultyrating" : "4.79106",             // out of a possible 5
+		"hit_length"       : "113",                 // seconds from first note to last note not including breaks
+		"source"           : "BMS",
+		"title"            : "Luxion",
+		"total_length"     : "145",                 // seconds from first note to last note including breaks
+		"version"          : "Overkill"
+		"mode"             : "0"                    // game mode
+	}, { ... }, ...]
 
 
 ## User
@@ -71,19 +72,19 @@ Retrieve general user information.
 A JSON list containing user information.
 
 	[{
-		"user_id" : "1",
-	    "username" : "User name",
-	    "count300" : "1337",                     // Total amount for all ranked and approved beatmaps played
-	    "count100 : "123",                       // Total amount for all ranked and approved beatmaps played
-	    "count50" : "69",                        // Total amount for all ranked and approved beatmaps played
-	    "playcount" : "42",                      // Only counts ranked and approved beatmaps
-	    "ranked_score" : "666666",               // Counts the best individual score on each ranked and approved beatmaps
-	    "total_score" : "999999998",             // Counts every score on ranked and approved beatmaps
-	    "pp_rank" : "2442",
-	    "level" : "50.5050",
-	    "pp_raw" : "3113",
-	    "accuracy" : "98.1234",
-	    "country" : "DE"
+		"user_id"      : "1",
+		"username"     : "User name",
+		"count300"     : "1337",      // Total amount for all ranked and approved beatmaps played
+		"count100      : "123",       // Total amount for all ranked and approved beatmaps played
+		"count50"      : "69",        // Total amount for all ranked and approved beatmaps played
+		"playcount"    : "42",        // Only counts ranked and approved beatmaps
+		"ranked_score" : "666666",    // Counts the best individual score on each ranked and approved beatmaps
+		"total_score"  : "999999998", // Counts every score on ranked and approved beatmaps
+		"pp_rank"      : "2442",
+		"level"        : "50.5050",
+		"pp_raw"       : "3113",
+		"accuracy"     : "98.1234",
+		"country"      : "DE"
 	}]
 
 
@@ -107,18 +108,18 @@ Retrieve information about the top 50 scores of a specified beatmap.
 A JSON list containing the top 50 scores of the specified beatmap.
 
 	[{
-		"score" : "1234567",
-	    "username" : "User name",
-	    "count300" : "300",
-	    "count100 : "50",
-	    "count50" : "10",
-	    "countmiss" : "1",
-	    "maxcombo" : "321",
-	    "countkatu" : "10",
-	    "countgeki" : "50",
-	    "perfect" : "0",                   // 1 = maximum combo of map reached, 0 otherwise
-	    "enabled_mods" : "1112",           // binary representation of mods used
-	    "user_id" : "1",
-	    "date" : "2013-06-22",
-            "rank" : "SH"
+		"score"        : "1234567",
+		"username"     : "User name",
+		"count300"     : "300",
+		"count100      : "50",
+		"count50"      : "10",
+		"countmiss"    : "1",
+		"maxcombo"     : "321",
+		"countkatu"    : "10",
+		"countgeki"    : "50",
+		"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
+		"enabled_mods" : "1112",       // binary representation of mods used
+		"user_id"      : "1",
+		"date"         : "2013-06-22",
+		"rank"         : "SH"
 	}, { ... }, ...]
