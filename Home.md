@@ -118,8 +118,40 @@ A JSON list containing the top 50 scores of the specified beatmap.
 		"countkatu"    : "10",
 		"countgeki"    : "50",
 		"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
-		"enabled_mods" : "76",       // bitwise flag representation of mods used. see reference
+		"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
 		"user_id"      : "1",
 		"date"         : "2013-06-22 9:11:16",
 		"rank"         : "SH"
 	}, { ... }, ...]
+
+###Reference
+
+####Mods
+Bitwise enum representing a combination of enabled mods.
+    [Flags]
+    enum Mods
+    {
+        None = 0,
+        NoFail = 1,
+        Easy = 2,
+        Hidden = 8,
+        HardRock = 16,
+        SuddenDeath = 32,
+        DoubleTime = 64,
+        Relax = 128,
+        HalfTime = 256,
+        Nightcore = 512,
+        Flashlight = 1024,
+        Autoplay = 2048,
+        SpunOut = 4096,
+        Relax2 = 8192,
+        Perfect = 16384,
+        Key4 = 32768,
+        Key5 = 65536,
+        Key6 = 131072,
+        Key7 = 262144,
+        Key8 = 524288,
+        keyMod = Key4 | Key5 | Key6 | Key7 | Key8,
+        FadeIn = 1048576,
+        Random = 2097152,
+    }
