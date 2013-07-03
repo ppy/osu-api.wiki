@@ -128,6 +128,7 @@ A JSON list containing the top 50 scores of the specified beatmap.
 
 ####Mods
 Bitwise enum representing a combination of enabled mods.
+
 	enum Mods
 	{
 	    None = 0,
