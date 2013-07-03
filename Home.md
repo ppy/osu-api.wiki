@@ -22,13 +22,13 @@ You may request an API key from https://osu.ppy.sh/p/api.
 ### /api/get_beatmaps
 
 ##### Overview
-Retrieve general beatmap information. Currently limited to ranked beatmaps.
+Retrieve general beatmap information.
 
 ###### URL
     /api/get_beatmaps
 ###### Parameters
 - **k** - api key **(required)**.
-- **since** - return all new beatmaps since this date; must be a MySQL date.
+- **since** - return all beatmaps ranked since this date; must be a MySQL date.
 - **s** - specify a beatmapset_id to return metadata from.
 
 ###### Response
