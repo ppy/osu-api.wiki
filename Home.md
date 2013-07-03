@@ -1,6 +1,5 @@
 #osu!api
 
-
 ## https://osu.ppy.sh/api/
 
 ## Api Version: 1.0
@@ -30,6 +29,7 @@ Retrieve general beatmap information.
 - **k** - api key **(required)**.
 - **since** - return all beatmaps ranked since this date; must be a MySQL date.
 - **s** - specify a beatmapset_id to return metadata from.
+- **b** - specify a beatmap_id to return metadata from.
 
 ###### Response
 
