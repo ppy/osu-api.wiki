@@ -118,7 +118,18 @@ A JSON list containing the top 50 scores of the specified beatmap.
 		"countkatu"    : "10",
 		"countgeki"    : "50",
 		"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
-		"enabled_mods" : "1112",       // binary representation of mods used
+		"enabled_mods" : "1112",       // binary representation of mods used, represented as decimal number
+                                       //  1 = NoFail
+                                       //  10 = Easy
+                                       //  100 = NoVideo
+                                       //  1000 = Hidden
+                                       //  10000 = HardRock
+                                       //  100000 = SuddenDeath
+                                       //  1000000 = DoubleTime
+                                       //  100000000 = HalfTime
+                                       //  1000000000 = NightCore (If NightCore is enabled, then the DoubleTime flag is also set!)
+                                       //  10000000000 = FlashLight
+                                       //  100000000000000 = Perfect
 		"user_id"      : "1",
 		"date"         : "2013-06-22 9:11:16",
 		"rank"         : "SH"
