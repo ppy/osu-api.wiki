@@ -120,6 +120,6 @@ A JSON list containing the top 50 scores of the specified beatmap.
 		"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
 		"enabled_mods" : "1112",       // binary representation of mods used
 		"user_id"      : "1",
-		"date"         : "2013-06-22",
+		"date"         : "2013-06-22 9:11:16",
 		"rank"         : "SH"
 	}, { ... }, ...]
