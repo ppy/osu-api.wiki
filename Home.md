@@ -12,6 +12,8 @@ The osu! API is intended to allow the creation of third-party awesomeness. It is
 
 Use the API for good. Don't overdo it. If in doubt, ask before (ab)using :). _this section may expand as necessary_.
 
+Current rate limit is set at an insanely high 1200 requests per minute, with burst capability of up to 200 beyond that. If you require more, you probably fall into the above category of abuse. If you are doing more than 60 requests a minute, you should probably give [peppy](mailto:pe@ppy.sh) a yell.
+
 ###Requesting Access
 
 You may request an API key from https://osu.ppy.sh/p/api.
