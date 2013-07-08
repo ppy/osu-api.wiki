@@ -87,6 +87,13 @@ A JSON list containing user information.
 		"pp_raw"       : "3113",
 		"accuracy"     : "98.1234",
 		"country"      : "DE"
+                "events"       : [{           // Contains the five latest events for this user
+                    "display_html":"<img src='\/images\/A_small.png'\/>...",
+                    "beatmap_id":"222342",
+                    "beatmapset_id":"54851",
+                    "date":"2013-07-07 22:34:04",
+                    "epicfactor":"1"          // How "epic" this event is (between 1 and 32)
+                }, { ... }, ...]
 	}]
 
 
