@@ -32,6 +32,7 @@ Retrieve general beatmap information.
 - **since** - return all beatmaps ranked since this date; must be a MySQL date.
 - **s** - specify a beatmapset_id to return metadata from.
 - **b** - specify a beatmap_id to return metadata from.
+- **u** - specify a user_id to return metadata from.
 
 ###### Response
 
