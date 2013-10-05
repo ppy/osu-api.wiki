@@ -69,7 +69,7 @@ Retrieve general user information.
 - **k** - api key **(required)**.
 - **u** - specify a user_id or a username to return metadata from.
 - **m** - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Equals to 0 if not defined.
-- Adding `type=string` to the query parameter will force to look the **u** parameter as a string. (See [issue #21](https://github.com/peppy/osu-api/issues/21) for details).
+- Adding `type=string` or `type=id` to the query parameter will force to look the **u** parameter either as a string or a user ID number. (See [issue #21](https://github.com/peppy/osu-api/issues/21) for details).
 
 ###### Response
 
