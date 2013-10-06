@@ -161,7 +161,7 @@ A JSON list containing match information, and player's result.
 		"match_id"     : "1936471",
 		"name"         : "Marcin's game",
 		"start_time"   : "2013-10-06 03:34:54",
-		"end_time"     : null                 // not supported yet - always null
+		"end_time"     : null             // not supported yet - always null
 	},
 	"games":[{
 		"game_id"      : "45668898",
