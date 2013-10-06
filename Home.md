@@ -41,6 +41,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 [{
 	"approved"         : "1",                   // 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
 	"approved_date"    : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
+	"last_update"      : "2013-07-06 16:51:22", // last update date, timezone same as above. May be after approved_date if map was unranked and reranked.
 	"artist"           : "Artist Name",
 	"beatmap_id"       : "252002",              // beatmap_id is per difficulty
 	"beatmapset_id"    : "93398",               // beatmapset_id groups difficulties into a set
