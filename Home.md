@@ -90,7 +90,7 @@ A JSON list containing user information.
 	"level"        : "50.5050",
 	"pp_raw"       : "3113",
 	"accuracy"     : "98.1234",
-	"country"      : "DE"
+	"country"      : "DE"         // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 	"events"       : [{           // Contains the five latest events for this user
 		"display_html"	: "<img src='\/images\/A_small.png'\/>...",
 		"beatmap_id"	: "222342",
