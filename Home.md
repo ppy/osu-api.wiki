@@ -71,7 +71,7 @@ Retrieve general user information.
 - `u` - specify a user_id or a username to return metadata from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
-- `event_days` - Max number of days between now and last event date. Optional, default value is 1.
+- `event_days` - Max number of days between now and last event date. Range of 1-31. Optional, default value is 1.
 
 ###### Response
 
