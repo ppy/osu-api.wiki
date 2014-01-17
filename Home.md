@@ -29,7 +29,7 @@ Retrieve general beatmap information.
     /api/get_beatmaps
 ###### Parameters
 - `k` - api key **(required)**.
-- `since` - return all beatmaps ranked since this date; must be a MySQL date.
+- `since` - return all beatmaps ranked since this date. Must be a MySQL date.
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
 - `u` - specify a user_id to return metadata from.
@@ -68,9 +68,10 @@ Retrieve general user information.
     /api/get_user
 ###### Parameters
 - `k` - api key **(required)**.
-- `u` - specify a user_id or a username to return metadata from.
-- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Equals to 0 if not defined.
-- `type` - specify if `u` is a user_id or a username. (Use `string` for usernames or `id` for user_id. See [issue #21](https://github.com/peppy/osu-api/issues/21) for details).
+- `u` - specify a user_id or a username to return metadata from **(required)**.
+- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
+- `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
+- `event_days` - Max number of days between now and last event date. Optional, default value is 1.
 
 ###### Response
 
@@ -93,8 +94,8 @@ A JSON list containing user information.
 	"count_rank_ss": "54",
 	"count_rank_s" : "81",        // Counts for SS/S/A ranks on maps
 	"count_rank_a" : "862",    
-	"country"      : "DE"         // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
-	"events"       : [{           // Contains events for this user from the last 24 hours
+	"country"      : "DE"         // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/wiki/ISO_3166-1_alpha-2)
+	"events"       : [{           // Contains events for this user
 		"display_html"	: "<img src='\/images\/A_small.png'\/>...",
 		"beatmap_id"	: "222342",
 		"beatmapset_id"	: "54851",
@@ -116,8 +117,8 @@ Retrieve information about the top 50 scores of a specified beatmap.
     /api/get_scores
 ###### Parameters
 - `k` - api key **(required)**.
-- `b` - specify a beatmap_id to return score information from.
-- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Equals to 0 if not defined.
+- `b` - specify a beatmap_id to return score information from **(required)**.
+- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 
 ###### Response
 
@@ -153,7 +154,7 @@ Retrieve information about multiplayer match.
 	/api/get_match
 ###### Parameters
 - `k` - api key **(required)**.
-- `mp` - match id to get information from.
+- `mp` - match id to get information from **(required)**.
 
 ###### Response
 A JSON list containing match information, and player's result.
