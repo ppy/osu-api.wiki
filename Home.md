@@ -118,6 +118,7 @@ Retrieve information about the top 50 scores of a specified beatmap.
 ###### Parameters
 - `k` - api key **(required)**.
 - `b` - specify a beatmap_id to return score information from **(required)**.
+- `u` - specify a user_id to return score information for.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 
 ###### Response
