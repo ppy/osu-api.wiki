@@ -48,6 +48,10 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"bpm"              : "196",
 	"creator"          : "RikiH_",
 	"difficultyrating" : "4.79106",             // out of a possible 5
+	"diff_size"        : "4",                   // Circle size value (CS)
+	"diff_overall"     : "6",                   // Overall difficulty (OD)
+	"diff_approach"    : "7",                   // Approach Rate (AR)
+	"diff_drain"       : "6",                   // Healthdrain (HP)
 	"hit_length"       : "113",                 // seconds from first note to last note not including breaks
 	"source"           : "BMS",
 	"title"            : "Luxion",
