@@ -148,6 +148,8 @@ A JSON list containing the top 50 scores of the specified beatmap.
 }, { ... }, ...]
 ````
 
+## Best Performance
+
 ### /api/get_user_best
 
 ##### Overview
@@ -160,30 +162,28 @@ Get the top 10 scores for the specified user.
 - `u` - specify a user_id or a username to return best scores from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behavior is automatic recognition (may be problematic for usernames made up of digits only).
-- `event_days` - Max number of days between now and last event date. Range of 1-31. Optional, default value is 1.
-
 ###### Response
 
 A JSON list containing the top 10 scores for the specified user.
 
 ````
 [{
+	"beatmap_id"   : "222342",
 	"score"        : "1234567",
 	"username"     : "User name",
+	"maxcombo"     : "321",
 	"count300"     : "300",
 	"count100      : "50",
 	"count50"      : "10",
 	"countmiss"    : "1",
-	"maxcombo"     : "321",
 	"countkatu"    : "10",
 	"countgeki"    : "50",
 	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
 	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
 	"user_id"      : "1",
 	"date"         : "2013-06-22 9:11:16",
-	"rank"         : "SH"
-	"beatmap_id"   : "222342"
-	"pp"           : "1.3"         //Float value
+	"rank"         : "SH",
+	"pp"           : "1.3019"         //Float value , 4 decimals
 }, { ... }, ...]
 ````
 
