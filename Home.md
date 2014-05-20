@@ -157,11 +157,13 @@ Get the top 10 scores for the specified user.
 
 ###### URL
     /api/get_user_best
+
 ###### Parameters
 - `k` - api key **(required)**.
 - `u` - specify a user_id or a username to return best scores from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behavior is automatic recognition (may be problematic for usernames made up of digits only).
+
 ###### Response
 
 A JSON list containing the top 10 scores for the specified user.
