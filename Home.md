@@ -144,7 +144,8 @@ A JSON list containing the top 50 scores of the specified beatmap.
 	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
 	"user_id"      : "1",
 	"date"         : "2013-06-22 9:11:16",
-	"rank"         : "SH"
+	"rank"         : "SH",
+	"pp"           : "1.3019"         //Float value , 4 decimals
 }, { ... }, ...]
 ````
 
