@@ -190,6 +190,45 @@ A JSON list containing the top 10 scores for the specified user.
 }, { ... }, ...]
 ````
 
+## Recently Played
+
+### /api/get_user_recent
+
+##### Overview
+Gets the user's ten most recent plays.
+
+###### URL
+	/api/get_user_recent
+###### Parameters
+- `k` - api key **(required)**.
+- `u` - specify a user_id or a username to return recent plays from **(required)**.
+- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
+- `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behavior is automatic recognition (may be problematic for usernames made up of digits only).
+
+###### Response
+
+A JSON list containing the user's ten most recent songs played.
+
+````
+[{
+	"beatmap_id"   : "987654",
+	"score"        : "1234567",
+	"username"     : "User name",
+	"maxcombo"     : "321",
+	"count50"      : "10",
+	"count100      : "50",
+	"count300"     : "300",
+	"countmiss"    : "1",
+	"countkatu"    : "10",
+	"countgeki"    : "50",
+	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
+	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
+	"user_id"      : "1",
+	"date"         : "2013-06-22 9:11:16",
+	"rank"         : "SH",
+}, { ... }, ...]
+````
+
 ## Multiplayer
 
 ### /api/get_match
