@@ -213,7 +213,6 @@ A JSON list containing the user's ten most recent songs played.
 [{
 	"beatmap_id"   : "987654",
 	"score"        : "1234567",
-	"username"     : "User name",
 	"maxcombo"     : "321",
 	"count50"      : "10",
 	"count100      : "50",
