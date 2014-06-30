@@ -47,7 +47,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"beatmapset_id"    : "93398",               // beatmapset_id groups difficulties into a set
 	"bpm"              : "196",
 	"creator"          : "RikiH_",
-	"difficultyrating" : "4.79106",             // out of a possible 5
+	"difficultyrating" : "4.79106",             // The amount of stars the map would have ingame and on the website
 	"diff_size"        : "4",                   // Circle size value (CS)
 	"diff_overall"     : "6",                   // Overall difficulty (OD)
 	"diff_approach"    : "7",                   // Approach Rate (AR)
