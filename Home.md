@@ -42,21 +42,21 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"approved"         : "1",                   // 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
 	"approved_date"    : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
 	"last_update"      : "2013-07-06 16:51:22", // last update date, timezone same as above. May be after approved_date if map was unranked and reranked.
-	"artist"           : "Artist Name",
+	"artist"           : "Luxion",
 	"beatmap_id"       : "252002",              // beatmap_id is per difficulty
 	"beatmapset_id"    : "93398",               // beatmapset_id groups difficulties into a set
 	"bpm"              : "196",
 	"creator"          : "RikiH_",
-	"difficultyrating" : "4.79106",             // The amount of stars the map would have ingame and on the website
+	"difficultyrating" : "5.59516",             // The amount of stars the map would have ingame and on the website
 	"diff_size"        : "4",                   // Circle size value (CS)
 	"diff_overall"     : "6",                   // Overall difficulty (OD)
 	"diff_approach"    : "7",                   // Approach Rate (AR)
 	"diff_drain"       : "6",                   // Healthdrain (HP)
 	"hit_length"       : "113",                 // seconds from first note to last note not including breaks
 	"source"           : "BMS",
-	"title"            : "Luxion",
+	"title"            : "High-Priestess",      // song name
 	"total_length"     : "145",                 // seconds from first note to last note including breaks
-	"version"          : "Overkill"
+	"version"          : "Overkill"             // difficulty name
 	"mode"             : "0"                    // game mode
 }, { ... }, ...]
 ````
