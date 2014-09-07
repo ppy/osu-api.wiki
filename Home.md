@@ -56,7 +56,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"source"           : "BMS",
 	"title"            : "High-Priestess",      // song name
 	"total_length"     : "145",                 // seconds from first note to last note including breaks
-	"version"          : "Overkill"             // difficulty name
+	"version"          : "Overkill",            // difficulty name
 	"mode"             : "0"                    // game mode
 }, { ... }, ...]
 ````
