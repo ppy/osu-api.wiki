@@ -154,7 +154,7 @@ A JSON list containing the top 50 scores of the specified beatmap.
 ### /api/get_user_best
 
 ##### Overview
-Get the top 10 scores for the specified user.
+Get the top scores for the specified user.
 
 ###### URL
     /api/get_user_best
