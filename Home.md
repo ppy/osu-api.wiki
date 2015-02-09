@@ -315,6 +315,11 @@ enum Mods
 	FadeIn         = 1048576,
 	Random         = 2097152,
 	LastMod        = 4194304,
-	FreeModAllowed = NoFail | Easy | Hidden | HardRock | SuddenDeath | Flashlight | FadeIn | Relax | Relax2 | SpunOut | keyMod
+	FreeModAllowed = NoFail | Easy | Hidden | HardRock | SuddenDeath | Flashlight | FadeIn | Relax | Relax2 | SpunOut | keyMod,
+	Key9           = 16777216,
+	Key10          = 33554432,
+	Key1           = 67108864,
+	Key3           = 134217728,
+	Key2           = 268435456
 }
 ````
