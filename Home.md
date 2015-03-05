@@ -32,7 +32,9 @@ Retrieve general beatmap information.
 - `since` - return all beatmaps ranked since this date. Must be a MySQL date.
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
-- `u` - specify a user_id to return metadata from.
+- `u` - specify a user_id or a username to return metadata from.
+- `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
+- `limit` - amount of results.
 
 ###### Response
 
@@ -122,8 +124,9 @@ Retrieve information about the top 50 scores of a specified beatmap.
 ###### Parameters
 - `k` - api key **(required)**.
 - `b` - specify a beatmap_id to return score information from **(required)**.
-- `u` - specify a user_id to return score information for.
+- `u` - specify a user_id or a username to return score information for.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
+- `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
 
 ###### Response
 
@@ -204,6 +207,7 @@ Gets the user's ten most recent plays.
 - `k` - api key **(required)**.
 - `u` - specify a user_id or a username to return recent plays from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
+- `limit` - amount of results (range between 1 and 50 - defaults to 10).
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behavior is automatic recognition (may be problematic for usernames made up of digits only).
 
 ###### Response
