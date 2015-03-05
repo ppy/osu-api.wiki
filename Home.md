@@ -33,7 +33,10 @@ Retrieve general beatmap information.
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
 - `u` - specify a user_id or a username to return metadata from.
-- `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
+- `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, 
+default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
+- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, maps of all modes are returned by default.
+- `a` - specify whether converted beatmaps are included (0 = not included, 1 = included). Only has an effect is `m` is chosen and not 0. Converted maps show their converted difficulty rating. Optional, default is 0.
 - `limit` - amount of results.
 
 ###### Response
