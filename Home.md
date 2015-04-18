@@ -307,7 +307,7 @@ enum Mods
 	DoubleTime     = 64,
 	Relax          = 128,
 	HalfTime       = 256,
-	Nightcore      = 512,
+	Nightcore      = 512, // Only set along with DoubleTime. i.e: NC only gives 576
 	Flashlight     = 1024,
 	Autoplay       = 2048,
 	SpunOut        = 4096,
