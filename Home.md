@@ -103,7 +103,7 @@ A JSON list containing user information.
 	"count_rank_ss": "54",
 	"count_rank_s" : "81",        // Counts for SS/S/A ranks on maps
 	"count_rank_a" : "862",    
-	"country"      : "DE"         // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/wiki/ISO_3166-1_alpha-2)
+	"country"      : "DE",        // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/wiki/ISO_3166-1_alpha-2)
 	"events"       : [{           // Contains events for this user
 		"display_html"	: "<img src='\/images\/A_small.png'\/>...",
 		"beatmap_id"	: "222342",
