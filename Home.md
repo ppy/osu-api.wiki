@@ -91,7 +91,7 @@ A JSON list containing user information.
 	"user_id"      : "1",
 	"username"     : "User name",
 	"count300"     : "1337",      // Total amount for all ranked and approved beatmaps played
-	"count100      : "123",       // Total amount for all ranked and approved beatmaps played
+	"count100"     : "123",       // Total amount for all ranked and approved beatmaps played
 	"count50"      : "69",        // Total amount for all ranked and approved beatmaps played
 	"playcount"    : "42",        // Only counts ranked and approved beatmaps
 	"ranked_score" : "666666",    // Counts the best individual score on each ranked and approved beatmaps
@@ -140,7 +140,7 @@ A JSON list containing the top 50 scores of the specified beatmap.
 	"score"        : "1234567",
 	"username"     : "User name",
 	"count300"     : "300",
-	"count100      : "50",
+	"count100"     : "50",
 	"count50"      : "10",
 	"countmiss"    : "1",
 	"maxcombo"     : "321",
@@ -183,7 +183,7 @@ A JSON list containing the top 10 scores for the specified user.
 	"username"     : "User name",
 	"maxcombo"     : "321",
 	"count300"     : "300",
-	"count100      : "50",
+	"count100"     : "50",
 	"count50"      : "10",
 	"countmiss"    : "1",
 	"countkatu"    : "10",
@@ -223,7 +223,7 @@ A JSON list containing the user's ten most recent songs played.
 	"score"        : "1234567",
 	"maxcombo"     : "321",
 	"count50"      : "10",
-	"count100      : "50",
+	"count100"     : "50",
 	"count300"     : "300",
 	"countmiss"    : "1",
 	"countkatu"    : "10",
@@ -232,7 +232,7 @@ A JSON list containing the user's ten most recent songs played.
 	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
 	"user_id"      : "1",
 	"date"         : "2013-06-22 9:11:16",
-	"rank"         : "SH",
+	"rank"         : "SH"
 }, { ... }, ...]
 ````
 
