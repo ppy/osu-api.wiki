@@ -37,7 +37,7 @@ Retrieve general beatmap information.
 default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, maps of all modes are returned by default.
 - `a` - specify whether converted beatmaps are included (0 = not included, 1 = included). Only has an effect if `m` is chosen and not 0. Converted maps show their converted difficulty rating. Optional, default is 0.
-- `limit` - amount of results.
+- `limit` - amount of results. Optional, default and maximum are 500.
 
 ###### Response
 
