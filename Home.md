@@ -129,6 +129,7 @@ Retrieve information about the top 50 scores of a specified beatmap.
 - `b` - specify a beatmap_id to return score information from **(required)**.
 - `u` - specify a user_id or a username to return score information for.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
+- `mods` - specify a mod or mod combination (See the [bitwise enum](https://github.com/peppy/osu-api/wiki#mods))
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
 
 ###### Response
