@@ -125,7 +125,7 @@ A JSON list containing user information.
 ### /api/get_scores
 
 ##### Overview
-Retrieve information about the top 50 scores of a specified beatmap.
+Retrieve information about the top 100 scores of a specified beatmap.
 
 ###### URL
     /api/get_scores
@@ -139,7 +139,7 @@ Retrieve information about the top 50 scores of a specified beatmap.
 
 ###### Response
 
-A JSON list containing the top 50 scores of the specified beatmap.
+A JSON list containing the top 100 scores of the specified beatmap.
 
 ````
 [{
