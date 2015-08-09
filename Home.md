@@ -175,7 +175,7 @@ Get the top scores for the specified user.
 - `k` - api key **(required)**.
 - `u` - specify a user_id or a username to return best scores from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
-- `limit` - amount of results (range between 1 and 50 - defaults to 10).
+- `limit` - amount of results (range between 1 and 100 - defaults to 10).
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behavior is automatic recognition (may be problematic for usernames made up of digits only).
 
 ###### Response
