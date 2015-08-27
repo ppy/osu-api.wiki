@@ -65,6 +65,8 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"title"            : "High-Priestess",      // song name
 	"total_length"     : "145",                 // seconds from first note to last note including breaks
 	"version"          : "Overkill",            // difficulty name
+	"file_md5"         : "c8f08438204abfcdd1a748ebfae67421",            
+                                                // md5 hash of the beatmap
 	"mode"             : "0",                   // game mode
 	"favourite_count"  : "121",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
 	"playcount"        : "9001",                // Number of times the beatmap was played
