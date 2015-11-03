@@ -67,7 +67,8 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"version"          : "Overkill",            // difficulty name
 	"file_md5"         : "c8f08438204abfcdd1a748ebfae67421",            
                                                 // md5 hash of the beatmap
-	"mode"             : "0",                   // game mode
+	"mode"             : "0",                   // game mode,
+	"tags"             : "melodious long",      // Beatmap tags separated by spaces.
 	"favourite_count"  : "121",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
 	"playcount"        : "9001",                // Number of times the beatmap was played
 	"passcount"        : "1337",                // Number of times the beatmap was passed, completed (the user didn't fail or retry)
