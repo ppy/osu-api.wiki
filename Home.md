@@ -72,7 +72,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 	"favourite_count"  : "121",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
 	"playcount"        : "9001",                // Number of times the beatmap was played
 	"passcount"        : "1337",                // Number of times the beatmap was passed, completed (the user didn't fail or retry)
-	"max_combo"        : "2101"                 // The maximum combo an user can reach playing this beatmap.
+	"max_combo"        : "2101"                 // The maximum combo a user can reach playing this beatmap.
 }, { ... }, ...]
 ````
 
@@ -279,7 +279,7 @@ A JSON list containing match information, and player's result.
 		"end_time"     : "2013-10-06 03:40:01",
 		"beatmap_id"   : "181717",
 		"play_mode"    : "0",              // standard = 0, taiko = 1, ctb = 2, o!m = 3
-		"match_type"   : "0",              // couldnt find
+		"match_type"   : "0",              // couldn't find
 		"scoring_type" : "0",              // winning condition: score = 0, accuracy = 1, combo = 2
 		"team_type"    : "0",              // Head to head = 0, Tag Co-op = 1, Team vs = 2, Tag Team vs = 3
 		"mods"         : "0",              // global mods, see reference below
