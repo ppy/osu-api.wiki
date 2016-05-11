@@ -280,7 +280,7 @@ A JSON list containing match information, and player's result.
 		"beatmap_id"   : "181717",
 		"play_mode"    : "0",              // standard = 0, taiko = 1, ctb = 2, o!m = 3
 		"match_type"   : "0",              // couldn't find
-		"scoring_type" : "0",              // winning condition: score = 0, accuracy = 1, combo = 2
+		"scoring_type" : "0",              // winning condition: score = 0, accuracy = 1, combo = 2, score v2 = 3
 		"team_type"    : "0",              // Head to head = 0, Tag Co-op = 1, Team vs = 2, Tag Team vs = 3
 		"mods"         : "0",              // global mods, see reference below
 		"scores"       : [{
