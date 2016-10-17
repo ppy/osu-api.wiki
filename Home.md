@@ -100,12 +100,12 @@ A JSON list containing user information.
 [{
 	"user_id"      : "1",
 	"username"     : "User name",
-	"count300"     : "1337",      // Total amount for all ranked and approved beatmaps played
-	"count100"     : "123",       // Total amount for all ranked and approved beatmaps played
-	"count50"      : "69",        // Total amount for all ranked and approved beatmaps played
+	"count300"     : "1337",      // Total amount for all ranked, approved, and loved beatmaps played
+	"count100"     : "123",       // Total amount for all ranked, approved, and loved beatmaps played
+	"count50"      : "69",        // Total amount for all ranked, approved, and loved beatmaps played
 	"playcount"    : "42",        // Only counts ranked, approved, and loved beatmaps
-	"ranked_score" : "666666",    // Counts the best individual score on each ranked and approved beatmaps
-	"total_score"  : "999999998", // Counts every score on ranked and approved beatmaps
+	"ranked_score" : "666666",    // Counts the best individual score on each ranked, approved, and loved beatmaps
+	"total_score"  : "999999998", // Counts every score on ranked, approved, and loved beatmaps
 	"pp_rank"      : "2442",
 	"level"        : "50.5050",
 	"pp_raw"       : "3113",
