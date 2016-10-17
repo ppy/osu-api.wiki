@@ -45,7 +45,7 @@ default behaviour is automatic recognition (may be problematic for usernames mad
 A JSON list containing all beatmaps (one per difficulty) matching criteria.
 ```javascript
 [{
-	"approved"         : "1",                   // 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
+	"approved"         : "1",                   // 4 = loved, 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
 	"approved_date"    : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
 	"last_update"      : "2013-07-06 16:51:22", // last update date, timezone same as above. May be after approved_date if map was unranked and reranked.
 	"artist"           : "Luxion",
@@ -103,7 +103,7 @@ A JSON list containing user information.
 	"count300"     : "1337",      // Total amount for all ranked and approved beatmaps played
 	"count100"     : "123",       // Total amount for all ranked and approved beatmaps played
 	"count50"      : "69",        // Total amount for all ranked and approved beatmaps played
-	"playcount"    : "42",        // Only counts ranked and approved beatmaps
+	"playcount"    : "42",        // Only counts ranked, approved, and loved beatmaps
 	"ranked_score" : "666666",    // Counts the best individual score on each ranked and approved beatmaps
 	"total_score"  : "999999998", // Counts every score on ranked and approved beatmaps
 	"pp_rank"      : "2442",
