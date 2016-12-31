@@ -108,7 +108,7 @@ A JSON list containing user information.
 	"total_score"  : "999999998", // Counts every score on ranked, approved, and loved beatmaps
 	"pp_rank"      : "2442",
 	"level"        : "50.5050",
-	"pp_raw"       : "3113",
+	"pp_raw"       : "3113",      // For inactive players this will be 0 to purge them from leaderboards
 	"accuracy"     : "98.1234",
 	"count_rank_ss": "54",
 	"count_rank_s" : "81",        // Counts for SS/S/A ranks on maps
