@@ -1,20 +1,20 @@
-#osu!api
+# osu!api
 
 ## https://osu.ppy.sh/api/
 
 ## Api Version: 1.0
 
-###Overview
+### Overview
 
 The osu! API is intended to allow the creation of third-party awesomeness. It is still in its infancy and primarily been written based on requests of users. If you have any additions you would like to see in the API, please file issues in this GitHub repository. Including a use case will help speed up implementation – if I see that it is going to be used for something cool I will be more likely to add it immediately.
 
-###Terms of Use
+### Terms of Use
 
 Use the API for good. Don't overdo it. If in doubt, ask before (ab)using :). _this section may expand as necessary_.
 
 Current rate limit is set at an insanely high 1200 requests per minute, with burst capability of up to 200 beyond that. If you require more, you probably fall into the above category of abuse. If you are doing more than 60 requests a minute, you should probably give [peppy](mailto:pe@ppy.sh) a yell.
 
-###Requesting Access
+### Requesting Access
 
 You may request an API key from https://osu.ppy.sh/p/api.
 
@@ -338,9 +338,9 @@ Note that the binary data you get when you decode above base64-string, is *not* 
 > The remaining data contains information about mouse movement and key presses in an wikipedia:LZMA stream
 (https://osu.ppy.sh/wiki/Osr_(file_format)#Format)
 
-###Reference
+### Reference
 
-####Mods
+#### Mods
 Bitwise enum representing a combination of enabled mods.
 
 ```csharp
@@ -380,7 +380,7 @@ enum Mods
 }
 ```
 
-####osu:// URL Schema
+#### osu:// URL Schema
 
 | schema                       | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
