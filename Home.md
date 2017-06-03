@@ -361,7 +361,7 @@ enum Mods
 	Autoplay       = 2048,
 	SpunOut        = 4096,
 	Relax2         = 8192,	// Autopilot?
-	Perfect        = 16384,
+	Perfect        = 16384, // Only set along with SuddenDeath. i.e: PF only gives 16416  
 	Key4           = 32768,
 	Key5           = 65536,
 	Key6           = 131072,
