@@ -215,7 +215,7 @@ A JSON list containing the top 10 scores for the specified user.
 ### /api/get_user_recent
 
 ##### Overview
-Gets the user's ten most recent plays.
+Gets the user's ten most recent plays over the last 24 hours.
 
 ###### URL
 	/api/get_user_recent
