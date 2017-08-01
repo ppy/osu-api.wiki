@@ -193,7 +193,6 @@ A JSON list containing the top 10 scores for the specified user.
 [{
 	"beatmap_id"   : "222342",
 	"score"        : "1234567",
-	"username"     : "User name",
 	"maxcombo"     : "321",
 	"count300"     : "300",
 	"count100"     : "50",
