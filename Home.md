@@ -335,7 +335,7 @@ A JSON object containing the key "content", which is a base64-encoded replay.
 
 Note that the binary data you get when you decode above base64-string, is *not* the contents of an `.osr`-file. It is the LZMA stream referred to by the osu-wiki here:
 > The remaining data contains information about mouse movement and key presses in an wikipedia:LZMA stream
-(https://osu.ppy.sh/wiki/Osr_(file_format)#Format)
+(https://osu.ppy.sh/help/wiki/osu!_File_Formats/Osr_(file_format))
 
 ### Reference
 
