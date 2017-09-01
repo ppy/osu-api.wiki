@@ -348,7 +348,7 @@ enum Mods
 	None           = 0,
 	NoFail         = 1,
 	Easy           = 2,
-	//NoVideo      = 4,
+	NoVideo        = 4, // Not used anymore, but can be found on old plays like Mesita on b/78239
 	Hidden         = 8,
 	HardRock       = 16,
 	SuddenDeath    = 32,
