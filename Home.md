@@ -150,6 +150,7 @@ A JSON list containing the top 100 scores of the specified beatmap.
 
 ```javascript
 [{
+	"score_id"     : "7654321",
 	"score"        : "1234567",
 	"username"     : "User name",
 	"count300"     : "300",
