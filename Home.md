@@ -111,7 +111,9 @@ A JSON list containing user information.
 	"pp_raw"       : "3113",      // For inactive players this will be 0 to purge them from leaderboards
 	"accuracy"     : "98.1234",
 	"count_rank_ss": "54",
-	"count_rank_s" : "81",        // Counts for SS/S/A ranks on maps
+	"count_rank_ssh": "54",
+	"count_rank_s" : "81",        // Counts for SS/SSH/S/SH/A ranks on maps
+	"count_rank_sh" : "81",
 	"count_rank_a" : "862",    
 	"country"      : "DE",        // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/)
 	"pp_country_rank":"1337",     // The user's rank in the country.
