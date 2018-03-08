@@ -152,22 +152,23 @@ A JSON list containing the top 100 scores of the specified beatmap.
 
 ```javascript
 [{
-	"score_id"     : "7654321",
-	"score"        : "1234567",
-	"username"     : "User name",
-	"count300"     : "300",
-	"count100"     : "50",
-	"count50"      : "10",
-	"countmiss"    : "1",
-	"maxcombo"     : "321",
-	"countkatu"    : "10",
-	"countgeki"    : "50",
-	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
-	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
-	"user_id"      : "1",
-	"date"         : "2013-06-22 9:11:16",
-	"rank"         : "SH",
-	"pp"           : "1.3019"         //Float value , 4 decimals
+	"score_id"         : "7654321",
+	"score"            : "1234567",
+	"username"         : "User name",
+	"count300"         : "300",
+	"count100"         : "50",
+	"count50"          : "10",
+	"countmiss"        : "1",
+	"maxcombo"         : "321",
+	"countkatu"        : "10",
+	"countgeki"        : "50",
+	"perfect"          : "0",          // 1 = maximum combo of map reached, 0 otherwise
+	"enabled_mods"     : "76",         // bitwise flag representation of mods used. see reference
+	"user_id"          : "1",
+	"date"             : "2013-06-22 9:11:16",
+	"rank"             : "SH",
+	"pp"               : "1.3019",        //Float value , 4 decimals
+	"replay_available" : "1"              // 1 = osu! official servers store the replay, 0 - does not
 }, { ... }, ...]
 ```
 
