@@ -29,7 +29,7 @@ Retrieve general beatmap information.
     /api/get_beatmaps
 ###### Parameters
 - `k` - api key **(required)**.
-- `since` - return all beatmaps ranked or loved since this date. Must be a MySQL date.
+- `since` - return all beatmaps ranked or loved since this date. Must be a MySQL date. In UTC
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
 - `u` - specify a user_id or a username to return metadata from.
@@ -46,8 +46,8 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 ```javascript
 [{
 	"approved"         : "1",                   // 4 = loved, 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
-	"approved_date"    : "2013-07-02 01:01:12", // date ranked, UTC+8 for now
-	"last_update"      : "2013-07-06 16:51:22", // last update date, timezone same as above. May be after approved_date if map was unranked and reranked.
+	"approved_date"    : "2013-07-02 01:01:12", // date ranked, in UTC
+	"last_update"      : "2013-07-06 16:51:22", // last update date, in UTC. May be after approved_date if map was unranked and reranked.
 	"artist"           : "Luxion",
 	"beatmap_id"       : "252002",              // beatmap_id is per difficulty
 	"beatmapset_id"    : "93398",               // beatmapset_id groups difficulties into a set
@@ -122,7 +122,7 @@ A JSON list containing user information.
 		"display_html"	: "<img src='\/images\/A_small.png'\/>...",
 		"beatmap_id"	: "222342",
 		"beatmapset_id"	: "54851",
-		"date"		: "2013-07-07 22:34:04",
+		"date"		: "2013-07-07 22:34:04", // in UTC
 		"epicfactor"	: "1"      // How "epic" this event is (between 1 and 32)
 	}, { ... }, ...]
 }]
@@ -166,7 +166,7 @@ A JSON list containing the top 100 scores of the specified beatmap.
 	"perfect"          : "0",          // 1 = maximum combo of map reached, 0 otherwise
 	"enabled_mods"     : "76",         // bitwise flag representation of mods used. see reference
 	"user_id"          : "1",
-	"date"             : "2013-06-22 9:11:16",
+	"date"             : "2013-06-22 9:11:16", // in UTC
 	"rank"             : "SH",
 	"pp"               : "1.3019",        //Float value , 4 decimals
 	"replay_available" : "1"              // 1 = osu! official servers store the replay, 0 - does not
@@ -208,7 +208,7 @@ A JSON list containing the top 10 scores for the specified user.
 	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
 	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
 	"user_id"      : "1",
-	"date"         : "2013-06-22 9:11:16",
+	"date"         : "2013-06-22 9:11:16", // in UTC
 	"rank"         : "SH",
 	"pp"           : "1.3019"         //Float value , 4 decimals
 }, { ... }, ...]
@@ -248,7 +248,7 @@ A JSON list containing the user's ten most recent songs played.
 	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
 	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
 	"user_id"      : "1",
-	"date"         : "2013-06-22 9:11:16",
+	"date"         : "2013-06-22 9:11:16", // in UTC
 	"rank"         : "SH"
 }, { ... }, ...]
 ```
@@ -274,13 +274,13 @@ A JSON list containing match information, and player's result.
 	"match":{
 		"match_id"     : "1936471",
 		"name"         : "Marcin's game",
-		"start_time"   : "2013-10-06 03:34:54",
-		"end_time"     : null             // not supported yet - always null
+		"start_time"   : "2013-10-06 03:34:54", // in UTC
+		"end_time"     : null             // null if not ended, date in UTC when match is disbanded
 	},
 	"games":[{
 		"game_id"      : "45668898",
-		"start_time"   : "2013-10-06 03:36:27",
-		"end_time"     : "2013-10-06 03:40:01",
+		"start_time"   : "2013-10-06 03:36:27", // in UTC
+		"end_time"     : "2013-10-06 03:40:01", // in UTC
 		"beatmap_id"   : "181717",
 		"play_mode"    : "0",              // standard = 0, taiko = 1, ctb = 2, o!m = 3
 		"match_type"   : "0",              // couldn't find
