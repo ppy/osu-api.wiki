@@ -101,6 +101,7 @@ A JSON list containing user information.
 [{
 	"user_id"              : "1",
 	"username"             : "User name",
+	"join_date"            : "2014-07-13 06:26:30", // In UTC
 	"count300"             : "1337",      // Total amount for all ranked, approved, and loved beatmaps played
 	"count100"             : "123",       // Total amount for all ranked, approved, and loved beatmaps played
 	"count50"              : "69",        // Total amount for all ranked, approved, and loved beatmaps played
@@ -123,7 +124,7 @@ A JSON list containing user information.
 		"display_html"	: "<img src='\/images\/A_small.png'\/>...",
 		"beatmap_id"	: "222342",
 		"beatmapset_id"	: "54851",
-		"date"		: "2013-07-07 22:34:04", // in UTC
+		"date"		: "2013-07-07 22:34:04", // In UTC
 		"epicfactor"	: "1"      // How "epic" this event is (between 1 and 32)
 	}, { ... }, ...]
 }]
