@@ -145,7 +145,7 @@ Retrieve information about the top 100 scores of a specified beatmap.
 - `b` - specify a beatmap_id to return score information from **(required)**.
 - `u` - specify a user_id or a username to return score information for.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
-- `mods` - specify a mod or mod combination (See the [bitwise enum](https://github.com/peppy/osu-api/wiki#mods))
+- `mods` - specify a mod or mod combination (See the [bitwise enum](#mods))
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
 - `limit` - amount of results from the top (range between 1 and 100 - defaults to 50).
 
@@ -331,6 +331,7 @@ As this is quite a load-heavy request, it has special rules about rate limiting.
 - `m` - the mode the score was played in **(required)**.
 - `b` - the beatmap ID (not beatmap set ID!) in which the replay was played **(required)**.
 - `u` - the user that has played the beatmap **(required)**.
+- `mods` - specify a mod or mod combination (See the [bitwise enum](#mods))
 
 ##### Response
 
