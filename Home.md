@@ -269,7 +269,7 @@ Retrieve information about multiplayer match.
 - `mp` - match id to get information from **(required)**.
 
 ###### Response
-A JSON list containing match information, and player's result.
+A JSON object containing match information, and player's result.
 
 ```javascript
 {
