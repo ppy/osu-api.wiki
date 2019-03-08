@@ -272,7 +272,7 @@ Retrieve information about multiplayer match.
 A JSON list containing match information, and player's result.
 
 ```javascript
-[{
+{
 	"match":{
 		"match_id"     : "1936471",
 		"name"         : "Marcin's game",
@@ -306,7 +306,7 @@ A JSON list containing match information, and player's result.
 			"pass"          : "1"         // if player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
 		},{ ... }  ...]
 	}, { ... },  ...]
-}]
+}
 ```
 
 ## Get replay data
