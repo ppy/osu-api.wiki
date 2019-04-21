@@ -1,6 +1,6 @@
 # osu!api
 
-## https://osu.ppy.sh/api/
+## https://osu.ppy.sh/p/api/
 
 ## Api Version: 1.0
 
