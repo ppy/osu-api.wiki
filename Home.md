@@ -39,6 +39,7 @@ default behaviour is automatic recognition (may be problematic for usernames mad
 - `a` - specify whether converted beatmaps are included (0 = not included, 1 = included). Only has an effect if `m` is chosen and not 0. Converted maps show their converted difficulty rating. Optional, default is 0.
 - `h` - the beatmap hash. It can be used, for instance, if you're trying to get what beatmap has a replay played in, as .osr replays only provide beatmap hashes (example of hash: a5b99395a42bd55bc5eb1d2411cbdf8b). Optional, by default all beatmaps are returned independently from the hash.
 - `limit` - amount of results. Optional, default and maximum are 500.
+- `mods` - mods that applies to the beatmap requested. (Refer to the Mods section below)
 
 ###### Response
 
@@ -46,34 +47,37 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
 ```javascript
 [{
 	"approved"         : "1",                   // 4 = loved, 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
-	"approved_date"    : "2013-07-02 01:01:12", // date ranked, in UTC
-	"last_update"      : "2013-07-06 16:51:22", // last update date, in UTC. May be after approved_date if map was unranked and reranked.
+	"approved_date"    : "2013-07-06 08:54:46", // date ranked, in UTC
+	"last_update"      : "2013-07-06 08:51:22", // last update date, in UTC. May be after approved_date if map was unranked and reranked.
 	"artist"           : "Luxion",
 	"beatmap_id"       : "252002",              // beatmap_id is per difficulty
 	"beatmapset_id"    : "93398",               // beatmapset_id groups difficulties into a set
 	"bpm"              : "196",
 	"creator"          : "RikiH_",
 	"creator_id"       : "686209",
-	"difficultyrating" : "5.59516",             // The amount of stars the map would have ingame and on the website
+	"difficultyrating" : "5.744717597961426",   // The amount of stars the map would have ingame and on the website
+	"diff_aim"         : "2.7706098556518555",
+	"diff_speed"       : "2.9062750339508057",
+	"diff_strain"      : "5.744717597961426",
 	"diff_size"        : "4",                   // Circle size value (CS)
-	"diff_overall"     : "6",                   // Overall difficulty (OD)
-	"diff_approach"    : "7",                   // Approach Rate (AR)
-	"diff_drain"       : "6",                   // Healthdrain (HP)
-	"hit_length"       : "113",                 // seconds from first note to last note not including breaks
+	"diff_overall"     : "8",                   // Overall difficulty (OD)
+	"diff_approach"    : "9",                   // Approach Rate (AR)
+	"diff_drain"       : "7",                   // Health drain (HP)
+	"hit_length"       : "114",                 // seconds from first note to last note not including breaks
 	"source"           : "BMS",
-	"genre_id"         : "1",                   // 0 = any, 1 = unspecified, 2 = video game, 3 = anime, 4 = rock, 5 = pop, 6 = other, 7 = novelty, 9 = hip hop, 10 = electronic (note that there's no 8)
+	"genre_id"         : "2",                   // 0 = any, 1 = unspecified, 2 = video game, 3 = anime, 4 = rock, 5 = pop, 6 = other, 7 = novelty, 9 = hip hop, 10 = electronic (note that there's no 8)
 	"language_id"      : "5",                   // 0 = any, 1 = other, 2 = english, 3 = japanese, 4 = chinese, 5 = instrumental, 6 = korean, 7 = french, 8 = german, 9 = swedish, 10 = spanish, 11 = italian
 	"title"            : "High-Priestess",      // song name
-	"total_length"     : "145",                 // seconds from first note to last note including breaks
+	"total_length"     : "146",                 // seconds from first note to last note including breaks
 	"version"          : "Overkill",            // difficulty name
 	"file_md5"         : "c8f08438204abfcdd1a748ebfae67421",            
-                                                // md5 hash of the beatmap
+                                                    // md5 hash of the beatmap
 	"mode"             : "0",                   // game mode,
-	"tags"             : "melodious long",      // Beatmap tags separated by spaces.
-	"favourite_count"  : "121",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
-	"playcount"        : "9001",                // Number of times the beatmap was played
-	"passcount"        : "1337",                // Number of times the beatmap was passed, completed (the user didn't fail or retry)
-	"max_combo"        : "2101"                 // The maximum combo a user can reach playing this beatmap.
+	"tags"             : "kloyd flower roxas",  // Beatmap tags separated by spaces.
+	"favourite_count"  : "140",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
+	"playcount"        : "94637",               // Number of times the beatmap was played
+	"passcount"        : "10599",               // Number of times the beatmap was passed, completed (the user didn't fail or retry)
+	"max_combo"        : "899"                  // The maximum combo a user can reach playing this beatmap.
 }, { ... }, ...]
 ```
 
