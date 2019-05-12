@@ -202,21 +202,22 @@ A JSON list containing the top 10 scores for the specified user.
 
 ```javascript
 [{
-	"beatmap_id"   : "222342",
-	"score"        : "1234567",
-	"maxcombo"     : "321",
-	"count300"     : "300",
-	"count100"     : "50",
-	"count50"      : "10",
-	"countmiss"    : "1",
-	"countkatu"    : "10",
-	"countgeki"    : "50",
-	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
-	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
-	"user_id"      : "1",
-	"date"         : "2013-06-22 9:11:16", // in UTC
-	"rank"         : "SH",
-	"pp"           : "1.3019"         //Float value , 4 decimals
+        "beatmap_id": "1582674",
+        "score_id": "2791309545",
+        "score": "5320058",
+        "maxcombo": "472",
+        "count50": "0",
+        "count100": "28",
+        "count300": "325",
+        "countmiss": "0",
+        "countkatu": "21",
+        "countgeki": "64",
+        "perfect": "0",          // 1 = maximum combo of map reached, 0 otherwise
+        "enabled_mods": "64",         // bitwise flag representation of mods used. see reference
+        "user_id": "3117824",
+        "date": "2019-04-27 13:52:15", // in UTC
+        "rank": "S",
+        "pp": "467.557"         //Float value , 4 decimals
 }, { ... }, ...]
 ```
 
