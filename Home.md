@@ -46,39 +46,39 @@ default behaviour is automatic recognition (may be problematic for usernames mad
 A JSON list containing all beatmaps (one per difficulty) matching criteria.
 ```javascript
 [{
-	"approved"             : "1",                   // 4 = loved, 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
-	"submit_date"          : "2013-05-15 11:32:26", // date submitted, in UTC
-	"approved_date"        : "2013-07-06 08:54:46", // date ranked, in UTC
-	"last_update"          : "2013-07-06 08:51:22", // last update date, in UTC. May be after approved_date if map was unranked and reranked.
-	"artist"               : "Luxion",
-	"beatmap_id"           : "252002",              // beatmap_id is per difficulty
-	"beatmapset_id"        : "93398",               // beatmapset_id groups difficulties into a set
-	"bpm"                  : "196",
-	"creator"              : "RikiH_",
-	"creator_id"           : "686209",
-	"difficultyrating"     : "5.744717597961426",   // The amount of stars the map would have ingame and on the website
-	"diff_aim"             : "2.7706098556518555",
-	"diff_speed"           : "2.9062750339508057",
-	"diff_size"            : "4",                   // Circle size value (CS)
-	"diff_overall"         : "8",                   // Overall difficulty (OD)
-	"diff_approach"        : "9",                   // Approach Rate (AR)
-	"diff_drain"           : "7",                   // Health drain (HP)
-	"hit_length"           : "114",                 // seconds from first note to last note not including breaks
-	"source"               : "BMS",
-	"genre_id"             : "2",                   // 0 = any, 1 = unspecified, 2 = video game, 3 = anime, 4 = rock, 5 = pop, 6 = other, 7 = novelty, 9 = hip hop, 10 = electronic (note that there's no 8)
-	"language_id"          : "5",                   // 0 = any, 1 = other, 2 = english, 3 = japanese, 4 = chinese, 5 = instrumental, 6 = korean, 7 = french, 8 = german, 9 = swedish, 10 = spanish, 11 = italian
-	"title"                : "High-Priestess",      // song name
-	"total_length"         : "146",                 // seconds from first note to last note including breaks
-	"version"              : "Overkill",            // difficulty name
-	"file_md5"             : "c8f08438204abfcdd1a748ebfae67421",            
+    "approved"             : "1",                   // 4 = loved, 3 = qualified, 2 = approved, 1 = ranked, 0 = pending, -1 = WIP, -2 = graveyard
+    "submit_date"          : "2013-05-15 11:32:26", // date submitted, in UTC
+    "approved_date"        : "2013-07-06 08:54:46", // date ranked, in UTC
+    "last_update"          : "2013-07-06 08:51:22", // last update date, in UTC. May be after approved_date if map was unranked and reranked.
+    "artist"               : "Luxion",
+    "beatmap_id"           : "252002",              // beatmap_id is per difficulty
+    "beatmapset_id"        : "93398",               // beatmapset_id groups difficulties into a set
+    "bpm"                  : "196",
+    "creator"              : "RikiH_",
+    "creator_id"           : "686209",
+    "difficultyrating"     : "5.744717597961426",   // The amount of stars the map would have ingame and on the website
+    "diff_aim"             : "2.7706098556518555",
+    "diff_speed"           : "2.9062750339508057",
+    "diff_size"            : "4",                   // Circle size value (CS)
+    "diff_overall"         : "8",                   // Overall difficulty (OD)
+    "diff_approach"        : "9",                   // Approach Rate (AR)
+    "diff_drain"           : "7",                   // Health drain (HP)
+    "hit_length"           : "114",                 // seconds from first note to last note not including breaks
+    "source"               : "BMS",
+    "genre_id"             : "2",                   // 0 = any, 1 = unspecified, 2 = video game, 3 = anime, 4 = rock, 5 = pop, 6 = other, 7 = novelty, 9 = hip hop, 10 = electronic (note that there's no 8)
+    "language_id"          : "5",                   // 0 = any, 1 = other, 2 = english, 3 = japanese, 4 = chinese, 5 = instrumental, 6 = korean, 7 = french, 8 = german, 9 = swedish, 10 = spanish, 11 = italian
+    "title"                : "High-Priestess",      // song name
+    "total_length"         : "146",                 // seconds from first note to last note including breaks
+    "version"              : "Overkill",            // difficulty name
+    "file_md5"             : "c8f08438204abfcdd1a748ebfae67421",            
                                                     // md5 hash of the beatmap
-	"mode"                 : "0",                   // game mode,
-	"tags"                 : "kloyd flower roxas",  // Beatmap tags separated by spaces.
-	"favourite_count"      : "140",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
-	"rating"               : "9.44779",
-	"playcount"            : "94637",               // Number of times the beatmap was played
-	"passcount"            : "10599",               // Number of times the beatmap was passed, completed (the user didn't fail or retry)
-	"max_combo"            : "899",                 // The maximum combo a user can reach playing this beatmap.
+    "mode"                 : "0",                   // game mode,
+    "tags"                 : "kloyd flower roxas",  // Beatmap tags separated by spaces.
+    "favourite_count"      : "140",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
+    "rating"               : "9.44779",
+    "playcount"            : "94637",               // Number of times the beatmap was played
+    "passcount"            : "10599",               // Number of times the beatmap was passed, completed (the user didn't fail or retry)
+    "max_combo"            : "899",                 // The maximum combo a user can reach playing this beatmap.
     "download_unavailable" : "0",                   // If the download for this beatmap is unavailable (old map, etc.)
     "audio_unavailable"    : "0"                    // If the audio for this beatmap is unavailable (DMCA takedown, etc.)
 }, { ... }, ...]
@@ -106,34 +106,34 @@ A JSON list containing user information.
 
 ```javascript
 [{
-	"user_id"              : "1",
-	"username"             : "User name",
-	"join_date"            : "2014-07-13 06:26:30", // In UTC
-	"count300"             : "1337",      // Total amount for all ranked, approved, and loved beatmaps played
-	"count100"             : "123",       // Total amount for all ranked, approved, and loved beatmaps played
-	"count50"              : "69",        // Total amount for all ranked, approved, and loved beatmaps played
-	"playcount"            : "42",        // Only counts ranked, approved, and loved beatmaps
-	"ranked_score"         : "666666",    // Counts the best individual score on each ranked, approved, and loved beatmaps
-	"total_score"          : "999999998", // Counts every score on ranked, approved, and loved beatmaps
-	"pp_rank"              : "2442",
-	"level"                : "50.5050",
-	"pp_raw"               : "3113",      // For inactive players this will be 0 to purge them from leaderboards
-	"accuracy"             : "98.1234",
-	"count_rank_ss"        : "54",
-	"count_rank_ssh"       : "54",
-	"count_rank_s"         : "81",        // Counts for SS/SSH/S/SH/A ranks on maps
-	"count_rank_sh"        : "81",
-	"count_rank_a"         : "862",    
-	"country"              : "DE",        // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/)
+    "user_id"              : "1",
+    "username"             : "User name",
+    "join_date"            : "2014-07-13 06:26:30", // In UTC
+    "count300"             : "1337",      // Total amount for all ranked, approved, and loved beatmaps played
+    "count100"             : "123",       // Total amount for all ranked, approved, and loved beatmaps played
+    "count50"              : "69",        // Total amount for all ranked, approved, and loved beatmaps played
+    "playcount"            : "42",        // Only counts ranked, approved, and loved beatmaps
+    "ranked_score"         : "666666",    // Counts the best individual score on each ranked, approved, and loved beatmaps
+    "total_score"          : "999999998", // Counts every score on ranked, approved, and loved beatmaps
+    "pp_rank"              : "2442",
+    "level"                : "50.5050",
+    "pp_raw"               : "3113",      // For inactive players this will be 0 to purge them from leaderboards
+    "accuracy"             : "98.1234",
+    "count_rank_ss"        : "54",
+    "count_rank_ssh"       : "54",
+    "count_rank_s"         : "81",        // Counts for SS/SSH/S/SH/A ranks on maps
+    "count_rank_sh"        : "81",
+    "count_rank_a"         : "862",    
+    "country"              : "DE",        // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/)
         "total_seconds_played" : "1823790",
-	"pp_country_rank"      :"1337",       // The user's rank in the country.
-	"events"               : [{           // Contains events for this user
-		"display_html"	: "<img src='\/images\/A_small.png'\/>...",
-		"beatmap_id"	: "222342",
-		"beatmapset_id"	: "54851",
-		"date"		: "2013-07-07 22:34:04", // In UTC
-		"epicfactor"	: "1"      // How "epic" this event is (between 1 and 32)
-	}, { ... }, ...]
+    "pp_country_rank"      :"1337",       // The user's rank in the country.
+    "events"               : [{           // Contains events for this user
+        "display_html"    : "<img src='\/images\/A_small.png'\/>...",
+        "beatmap_id"    : "222342",
+        "beatmapset_id"    : "54851",
+        "date"        : "2013-07-07 22:34:04", // In UTC
+        "epicfactor"    : "1"      // How "epic" this event is (between 1 and 32)
+    }, { ... }, ...]
 }]
 ```
 
@@ -162,23 +162,23 @@ A JSON list containing the top 100 scores of the specified beatmap.
 
 ```javascript
 [{
-	"score_id"         : "7654321",
-	"score"            : "1234567",
-	"username"         : "User name",
-	"count300"         : "300",
-	"count100"         : "50",
-	"count50"          : "10",
-	"countmiss"        : "1",
-	"maxcombo"         : "321",
-	"countkatu"        : "10",
-	"countgeki"        : "50",
-	"perfect"          : "0",          // 1 = maximum combo of map reached, 0 otherwise
-	"enabled_mods"     : "76",         // bitwise flag representation of mods used. see reference
-	"user_id"          : "1",
-	"date"             : "2013-06-22 9:11:16", // in UTC
-	"rank"             : "SH",
-	"pp"               : "1.3019",        //Float value , 4 decimals
-	"replay_available" : "1"              // 1 = osu! official servers store the replay, 0 - does not
+    "score_id"         : "7654321",
+    "score"            : "1234567",
+    "username"         : "User name",
+    "count300"         : "300",
+    "count100"         : "50",
+    "count50"          : "10",
+    "countmiss"        : "1",
+    "maxcombo"         : "321",
+    "countkatu"        : "10",
+    "countgeki"        : "50",
+    "perfect"          : "0",          // 1 = maximum combo of map reached, 0 otherwise
+    "enabled_mods"     : "76",         // bitwise flag representation of mods used. see reference
+    "user_id"          : "1",
+    "date"             : "2013-06-22 9:11:16", // in UTC
+    "rank"             : "SH",
+    "pp"               : "1.3019",        //Float value , 4 decimals
+    "replay_available" : "1"              // 1 = osu! official servers store the replay, 0 - does not
 }, { ... }, ...]
 ```
 
@@ -232,7 +232,7 @@ A JSON list containing the top 10 scores for the specified user.
 Gets the user's ten most recent plays over the last 24 hours.
 
 ###### URL
-	/api/get_user_recent
+    /api/get_user_recent
 ###### Parameters
 - `k` - api key **(required)**.
 - `u` - specify a user_id or a username to return recent plays from **(required)**.
@@ -246,20 +246,20 @@ A JSON list containing the user's ten most recent songs played.
 
 ```javascript
 [{
-	"beatmap_id"   : "987654",
-	"score"        : "1234567",
-	"maxcombo"     : "321",
-	"count50"      : "10",
-	"count100"     : "50",
-	"count300"     : "300",
-	"countmiss"    : "1",
-	"countkatu"    : "10",
-	"countgeki"    : "50",
-	"perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
-	"enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
-	"user_id"      : "1",
-	"date"         : "2013-06-22 9:11:16", // in UTC
-	"rank"         : "SH"
+    "beatmap_id"   : "987654",
+    "score"        : "1234567",
+    "maxcombo"     : "321",
+    "count50"      : "10",
+    "count100"     : "50",
+    "count300"     : "300",
+    "countmiss"    : "1",
+    "countkatu"    : "10",
+    "countgeki"    : "50",
+    "perfect"      : "0",          // 1 = maximum combo of map reached, 0 otherwise
+    "enabled_mods" : "76",         // bitwise flag representation of mods used. see reference
+    "user_id"      : "1",
+    "date"         : "2013-06-22 9:11:16", // in UTC
+    "rank"         : "SH"
 }, { ... }, ...]
 ```
 
@@ -271,7 +271,7 @@ A JSON list containing the user's ten most recent songs played.
 Retrieve information about multiplayer match.
 
 ###### URL
-	/api/get_match
+    /api/get_match
 ###### Parameters
 - `k` - api key **(required)**.
 - `mp` - match id to get information from **(required)**.
@@ -281,39 +281,39 @@ A JSON object containing match information, and player's result.
 
 ```javascript
 {
-	"match":{
-		"match_id"     : "1936471",
-		"name"         : "Marcin's game",
-		"start_time"   : "2013-10-06 03:34:54", // in UTC
-		"end_time"     : null             // null if not ended, date in UTC when match is disbanded
-	},
-	"games":[{
-		"game_id"      : "45668898",
-		"start_time"   : "2013-10-06 03:36:27", // in UTC
-		"end_time"     : "2013-10-06 03:40:01", // in UTC
-		"beatmap_id"   : "181717",
-		"play_mode"    : "0",              // standard = 0, taiko = 1, ctb = 2, o!m = 3
-		"match_type"   : "0",              // couldn't find
-		"scoring_type" : "0",              // winning condition: score = 0, accuracy = 1, combo = 2, score v2 = 3
-		"team_type"    : "0",              // Head to head = 0, Tag Co-op = 1, Team vs = 2, Tag Team vs = 3
-		"mods"         : "0",              // global mods, see reference below
-		"scores"       : [{
-			"slot"          : "0",         // 0 based index of player's slot
-			"team"          : "0",         // if mode doesn't support teams it is 0, otherwise 1 = blue, 2 = red
-			"user_id"       : "722665",
-			"score"         : "3415874",
-			"maxcombo"      : "411",
-			"rank"          : "0",         // not used
-			"count50"       : "0",
-			"count100"      : "11",
-			"count300"      : "425",
-			"countmiss"     : "1",
-			"countgeki"     : "67",
-			"countkatu"     : "9",
-			"perfect"       : "0",        // full combo
-			"pass"          : "1"         // if player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
-		},{ ... }  ...]
-	}, { ... },  ...]
+    "match":{
+        "match_id"     : "1936471",
+        "name"         : "Marcin's game",
+        "start_time"   : "2013-10-06 03:34:54", // in UTC
+        "end_time"     : null             // null if not ended, date in UTC when match is disbanded
+    },
+    "games":[{
+        "game_id"      : "45668898",
+        "start_time"   : "2013-10-06 03:36:27", // in UTC
+        "end_time"     : "2013-10-06 03:40:01", // in UTC
+        "beatmap_id"   : "181717",
+        "play_mode"    : "0",              // standard = 0, taiko = 1, ctb = 2, o!m = 3
+        "match_type"   : "0",              // couldn't find
+        "scoring_type" : "0",              // winning condition: score = 0, accuracy = 1, combo = 2, score v2 = 3
+        "team_type"    : "0",              // Head to head = 0, Tag Co-op = 1, Team vs = 2, Tag Team vs = 3
+        "mods"         : "0",              // global mods, see reference below
+        "scores"       : [{
+            "slot"          : "0",         // 0 based index of player's slot
+            "team"          : "0",         // if mode doesn't support teams it is 0, otherwise 1 = blue, 2 = red
+            "user_id"       : "722665",
+            "score"         : "3415874",
+            "maxcombo"      : "411",
+            "rank"          : "0",         // not used
+            "count50"       : "0",
+            "count100"      : "11",
+            "count300"      : "425",
+            "countmiss"     : "1",
+            "countgeki"     : "67",
+            "countkatu"     : "9",
+            "perfect"       : "0",        // full combo
+            "pass"          : "1"         // if player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
+        },{ ... }  ...]
+    }, { ... },  ...]
 }
 ```
 
@@ -331,7 +331,7 @@ As this is quite a load-heavy request, it has special rules about rate limiting.
 
 ##### URL
 
-	/api/get_replay
+    /api/get_replay
 
 ##### Parameters
 
@@ -363,38 +363,38 @@ Bitwise enum representing a combination of enabled mods.
 ```csharp
 enum Mods
 {
-	None           = 0,
-	NoFail         = 1,
-	Easy           = 2,
-	TouchDevice    = 4,
-	Hidden         = 8,
-	HardRock       = 16,
-	SuddenDeath    = 32,
-	DoubleTime     = 64,
-	Relax          = 128,
-	HalfTime       = 256,
-	Nightcore      = 512, // Only set along with DoubleTime. i.e: NC only gives 576
-	Flashlight     = 1024,
-	Autoplay       = 2048,
-	SpunOut        = 4096,
-	Relax2         = 8192,	// Autopilot
-	Perfect        = 16384, // Only set along with SuddenDeath. i.e: PF only gives 16416  
-	Key4           = 32768,
-	Key5           = 65536,
-	Key6           = 131072,
-	Key7           = 262144,
-	Key8           = 524288,
-	FadeIn         = 1048576,
-	Random         = 2097152,
-	Cinema         = 4194304,
-	Target         = 8388608,
-	Key9           = 16777216,
-	KeyCoop        = 33554432,
-	Key1           = 67108864,
-	Key3           = 134217728,
-	Key2           = 268435456,
-	ScoreV2        = 536870912,
-	LastMod        = 1073741824,
+    None           = 0,
+    NoFail         = 1,
+    Easy           = 2,
+    TouchDevice    = 4,
+    Hidden         = 8,
+    HardRock       = 16,
+    SuddenDeath    = 32,
+    DoubleTime     = 64,
+    Relax          = 128,
+    HalfTime       = 256,
+    Nightcore      = 512, // Only set along with DoubleTime. i.e: NC only gives 576
+    Flashlight     = 1024,
+    Autoplay       = 2048,
+    SpunOut        = 4096,
+    Relax2         = 8192,    // Autopilot
+    Perfect        = 16384, // Only set along with SuddenDeath. i.e: PF only gives 16416  
+    Key4           = 32768,
+    Key5           = 65536,
+    Key6           = 131072,
+    Key7           = 262144,
+    Key8           = 524288,
+    FadeIn         = 1048576,
+    Random         = 2097152,
+    Cinema         = 4194304,
+    Target         = 8388608,
+    Key9           = 16777216,
+    KeyCoop        = 33554432,
+    Key1           = 67108864,
+    Key3           = 134217728,
+    Key2           = 268435456,
+    ScoreV2        = 536870912,
+    LastMod        = 1073741824,
         KeyMod = Key1 | Key2 | Key3 | Key4 | Key5 | Key6 | Key7 | Key8 | Key9 | KeyCoop,
         FreeModAllowed = NoFail | Easy | Hidden | HardRock | SuddenDeath | Flashlight | FadeIn | Relax | Relax2 | SpunOut | KeyMod,
         ScoreIncreaseMods = Hidden | HardRock | DoubleTime | Flashlight | FadeIn
