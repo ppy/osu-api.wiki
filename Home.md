@@ -78,6 +78,9 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
     "rating"               : "9.44779",
     "playcount"            : "94637",               // Number of times the beatmap was played
     "passcount"            : "10599",               // Number of times the beatmap was passed, completed (the user didn't fail or retry)
+    "count_normal"         : "388",
+    "count_slider"         : "222",
+    "count_spinner"        : "3",
     "max_combo"            : "899",                 // The maximum combo a user can reach playing this beatmap.
     "download_unavailable" : "0",                   // If the download for this beatmap is unavailable (old map, etc.)
     "audio_unavailable"    : "0"                    // If the audio for this beatmap is unavailable (DMCA takedown, etc.)
@@ -125,7 +128,7 @@ A JSON list containing user information.
     "count_rank_sh"        : "81",
     "count_rank_a"         : "862",    
     "country"              : "DE",        // Uses the ISO3166-1 alpha-2 country code naming. See this for more information: http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/)
-        "total_seconds_played" : "1823790",
+    "total_seconds_played" : "1823790",
     "pp_country_rank"      :"1337",       // The user's rank in the country.
     "events"               : [{           // Contains events for this user
         "display_html"    : "<img src='\/images\/A_small.png'\/>...",
