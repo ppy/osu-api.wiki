@@ -314,7 +314,8 @@ A JSON object containing match information, and player's result.
             "countgeki"     : "67",
             "countkatu"     : "9",
             "perfect"       : "0",        // full combo
-            "pass"          : "1"         // if player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
+            "pass"          : "1",        // if player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
+            "enabled_mods"  : null
         },{ ... }  ...]
     }, { ... },  ...]
 }
