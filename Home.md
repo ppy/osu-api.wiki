@@ -172,7 +172,7 @@ A JSON list containing the top 100 scores of the specified beatmap.
     "count100"         : "50",
     "count50"          : "10",
     "countmiss"        : "1",
-    "maxcombo"         : "321",
+    "maxcombo"         : "421",
     "countkatu"        : "10",
     "countgeki"        : "50",
     "perfect"          : "0",          // 1 = maximum combo of map reached, 0 otherwise
@@ -251,7 +251,7 @@ A JSON list containing the user's ten most recent songs played.
 [{
     "beatmap_id"   : "987654",
     "score"        : "1234567",
-    "maxcombo"     : "321",
+    "maxcombo"     : "421",
     "count50"      : "10",
     "count100"     : "50",
     "count300"     : "300",
