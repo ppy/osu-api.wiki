@@ -1,6 +1,6 @@
 # osu!api
 
-## https://old.ppy.sh/p/api/
+## https://osu.ppy.sh/p/api/
 
 ## Api Version: 1.0
 
@@ -16,7 +16,7 @@ Current rate limit is set at an insanely high 1200 requests per minute, with bur
 
 ### Requesting Access
 
-You may request an API key from https://old.ppy.sh/p/api.
+You may request an API key from https://osu.ppy.sh/p/api/.
 
 ## Beatmap
 
