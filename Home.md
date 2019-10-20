@@ -185,7 +185,7 @@ A JSON list containing the top 100 scores of the specified beatmap.
     "date"             : "2013-06-22 9:11:16", // in UTC
     "rank"             : "SH",
     "pp"               : "1.3019",        //Float value , 4 decimals
-    "replay_available" : "1"              // 1 = osu! official servers store the replay, 0 - does not
+    "replay_available" : "1"              // 1 = replay is available for download, 0 = replay is unavailable
 }, { ... }, ...]
 ```
 
@@ -227,7 +227,9 @@ A JSON list containing the top 10 scores for the specified user.
         "user_id"      : "3117824",
         "date"         : "2019-04-27 13:52:15", // in UTC
         "rank"         : "S",
-        "pp"           : "467.557"         //Float value , 4 decimals
+        "pp"           : "467.557      // float value, 4 decimals
+       "replay_available" : "1"        // 1 = replay is available for download, 0 = replay is unavailable
+
 }, { ... }, ...]
 ```
 
