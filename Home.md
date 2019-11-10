@@ -346,9 +346,9 @@ As this is quite a load-heavy request, it has special rules about rate limiting.
 ##### Parameters
 
 - `k` - api key **(required)**.
-- `m` - the mode the score was played in **(required)**.
 - `b` - the beatmap ID (not beatmap set ID!) in which the replay was played **(required)**.
 - `u` - the user that has played the beatmap **(required)**.
+- `m` - the mode the score was played in.
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, 
 default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
 - `mods` - specify a mod or mod combination (See the [bitwise enum](#mods))
