@@ -227,7 +227,7 @@ A JSON list containing the top 10 scores for the specified user.
         "user_id"      : "3117824",
         "date"         : "2019-04-27 13:52:15", // in UTC
         "rank"         : "S",
-        "pp"           : "467.557      // float value, 4 decimals
+        "pp"           : "467.557"      // float value, 4 decimals
         "replay_available" : "1"        // 1 = replay is available for download, 0 = replay is unavailable
 
 }, { ... }, ...]
