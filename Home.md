@@ -143,7 +143,13 @@ A JSON list containing user information.
     }, { ... }, ...]
 }]
 ```
+## how to get the user images
 
+### url 
+http://s.ppy.sh/a/user_id
+
+#### result
+you get an object image that you can use in <img>
 
 ## Scores
 
