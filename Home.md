@@ -98,7 +98,7 @@ https://assets.ppy.sh/beatmaps/beatmapset_id/covers/cover.jpg
 Note: you have to give the beatmapset_id not the beatmap_id
 
 ### result
-you get an image object wich you can put in an <img> 
+you get an image object wich you can put in an html img component
 
 ## User
 
@@ -158,7 +158,7 @@ A JSON list containing user information.
 http://s.ppy.sh/a/user_id
 
 #### result
-you get an object image that you can use in <img>
+you get an object image that you can use in html img component
 
 ## Scores
 
