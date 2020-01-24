@@ -143,7 +143,7 @@ A JSON list containing user information.
     }, { ... }, ...]
 }]
 ```
-## how to get the user images
+## how to get the user image
 
 ### url 
 http://s.ppy.sh/a/user_id
