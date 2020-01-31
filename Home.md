@@ -163,7 +163,7 @@ you get an object image that you can use in html img component
 ## how to get the user background Image
 
 ### url 
-https://assets.ppy.sh/user-profile-covers/user_id.jpeg
+https://assets.ppy.sh/user-profile-covers/user_id/f6b09f3b138d75266005a1c9d78e985b95021da1ac16d32429d8f10c2db8c895.jpeg
 
 #### result
 you get an object image that you can use in html img component
