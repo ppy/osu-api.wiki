@@ -152,13 +152,22 @@ A JSON list containing user information.
     }, { ... }, ...]
 }]
 ```
-## how to get the user image
+## how to get the user profile image
 
 ### url 
 http://s.ppy.sh/a/user_id
 
 #### result
 you get an object image that you can use in html img component
+
+## how to get the user background Image
+
+### url 
+https://assets.ppy.sh/user-profile-covers/user_id.jpeg
+
+#### result
+you get an object image that you can use in html img component
+
 
 ## Scores
 
