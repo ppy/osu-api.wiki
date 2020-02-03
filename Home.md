@@ -100,6 +100,16 @@ Note: you have to give the beatmapset_id not the beatmap_id
 ### result
 you get an image object wich you can put in an html img component
 
+## get the beatmap cover thumbnail
+
+### url
+https://b.ppy.sh/thumb/<beatmapset_id>l.jpg
+
+Note: you have to give the beatmapset_id not the beatmap_id
+
+### result
+you get an image object wich you can put in an html img component
+
 ## User
 
 ### /api/get_user
