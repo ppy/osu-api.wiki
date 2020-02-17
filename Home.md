@@ -86,6 +86,8 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
     "count_slider"         : "222",
     "count_spinner"        : "3",
     "max_combo"            : "899",                 // The maximum combo a user can reach playing this beatmap.
+    "storyboard"           : "0",                   // If this beatmap has a storyboard
+    "video"                : "0",                   // If this beatmap has a video
     "download_unavailable" : "0",                   // If the download for this beatmap is unavailable (old map, etc.)
     "audio_unavailable"    : "0"                    // If the audio for this beatmap is unavailable (DMCA takedown, etc.)
 }, { ... }, ...]
