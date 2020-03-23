@@ -92,25 +92,19 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
     "audio_unavailable"    : "0"                    // If the audio for this beatmap is unavailable (DMCA takedown, etc.)
 }, { ... }, ...]
 ```
-## get the beatmap cover background
+### Beatmap cover image
 
-### url
-https://assets.ppy.sh/beatmaps/beatmapset_id/covers/cover.jpg
+###### URL
+    https://assets.ppy.sh/beatmaps/<beatmapset_id>/covers/cover.jpg
 
-Note: you have to give the beatmapset_id not the beatmap_id
+Note: you have to use the beatmapset_id not the beatmap_id
 
-### result
-you get an image object which you can put in an html img component
+### Beatmap cover thumbnail
 
-## get the beatmap cover thumbnail
+###### URL
+    https://b.ppy.sh/thumb/<beatmapset_id>l.jpg
 
-### url
-https://b.ppy.sh/thumb/<beatmapset_id>l.jpg
-
-Note: you have to give the beatmapset_id not the beatmap_id
-
-### result
-you get an image object which you can put in an html img component
+Note: you have to use the beatmapset_id not the beatmap_id
 
 ## User
 
@@ -164,14 +158,10 @@ A JSON list containing user information.
     }, { ... }, ...]
 }]
 ```
-## how to get the user profile image
+### User profile image
 
-### url 
-http://s.ppy.sh/a/user_id
-
-#### result
-you get an object image that you can use in html img component
-
+###### URL
+    http://s.ppy.sh/a/user_id
 
 ## Scores
 
