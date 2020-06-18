@@ -69,7 +69,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
     "diff_drain"           : "7",                   // Health drain (HP)
     "hit_length"           : "114",                 // seconds from first note to last note not including breaks
     "source"               : "BMS",
-    "genre_id"             : "2",                   // 0 = any, 1 = unspecified, 2 = video game, 3 = anime, 4 = rock, 5 = pop, 6 = other, 7 = novelty, 9 = hip hop, 10 = electronic (note that there's no 8)
+    "genre_id"             : "2",                   // 0 = any, 1 = unspecified, 2 = video game, 3 = anime, 4 = rock, 5 = pop, 6 = other, 7 = novelty, 9 = hip hop, 10 = electronic, 13 = folk (note that there's no 8)
     "language_id"          : "5",                   // 0 = any, 1 = other, 2 = english, 3 = japanese, 4 = chinese, 5 = instrumental, 6 = korean, 7 = french, 8 = german, 9 = swedish, 10 = spanish, 11 = italian
     "title"                : "High-Priestess",      // song name
     "total_length"         : "146",                 // seconds from first note to last note including breaks
