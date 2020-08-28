@@ -32,7 +32,7 @@ Retrieve general beatmap information.
 ###### URL
     /api/get_beatmaps
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - api key **(required)**.d
 - `since` - return all beatmaps ranked or loved since this date. Must be a MySQL date. In UTC
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
