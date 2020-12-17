@@ -2,7 +2,7 @@
 
 ## https://osu.ppy.sh/p/api/
 
-## Api Version: 1.0
+### Api Version: 1.0
 
 ### Overview
 
