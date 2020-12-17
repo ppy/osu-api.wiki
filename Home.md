@@ -1,6 +1,6 @@
 # osu!api
 
-## IMPORTANT
+### IMPORTANT
 
 This is not the current version of the API. Please see the new [API v2 documentation](https://docs.ppy.sh) for the latest version. Some features are not yet available in the newer version, but those that are should be preferred to v1 for future compatibility.
 
