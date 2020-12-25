@@ -2,32 +2,32 @@
 
 ## https://osu.ppy.sh/p/api/
 
-### Api Version: 1.0
+### Versi Api: 1.0
 
-### Overview
+### Iktisar
 
 Osu! API adalah sebuah rest api yang digunakan untuk mengetahui informasi yang ada di dalam osu! seperti skor beatmap dan lain-lain
-### Terms of Use
+### Terms of Use (Syarat penggunaan)
 
-Gunakan API Ini sebaik-baiknya.dilarang melakukan sesuatu hal yang gak perlu dan merusak server hanya karena satu orang
+Gunakan API Ini sebaik-baiknya. Dilarang melakukan sesuatu hal yang gak perlu dan merusak server hanya karena satu orang
 
-Current rate limit is set at an insanely high 1200 requests per minute, with burst capability of up to 200 beyond that. If you require more, you probably fall into the above category of abuse. If you are doing more than 60 requests a minute, you should probably give [peppy](mailto:pe@ppy.sh) a yell.
+Rate limit (batas permintaan) saat ini disetel pada angka yang sangat tinggi yaitu 1200 permintaan per menit, dengan kemampuan melebihi hingga 200 diatas angka tersebut. Jika kamu butuh lebih, kamu mungkin di tempatkan diatas kategori abuse (penyalahgunaan). Jika kamu melakukan permintaan lebih dari 60 permintaan dalam satu menit, kamu mungkin seharusnya memberikan pesan kepada [peppy](mailto:pe@ppy.sh).
 
 ### Requesting Access
 
-You may request an API key from https://osu.ppy.sh/p/api.
+Kamu bisa meminta sebuah API Key dari https://osu.ppy.sh/p/api.
 
 ## Beatmap
 
 ### /api/get_beatmaps
 
-##### Overview
-Retrieve general beatmap information.
+##### Ikhtisar
+Mengambil informasi umum beatmap.
 
 ###### URL
     /api/get_beatmaps
-###### Parameters
-- `k` - api key **(required)**.
+###### Parameter
+- `k` - api key **(dibutuhkan)**.
 - `since` - return all beatmaps ranked or loved since this date. Must be a MySQL date. In UTC
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
