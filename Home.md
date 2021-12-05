@@ -6,17 +6,17 @@ This is not the current version of the API. Please see the new [API v2 documenta
 
 ## https://osu.ppy.sh/p/api
 
-## Api Version: 1.0
+## API Version: 1.0
 
 ### Overview
 
-The osu! API is intended to allow the creation of third-party awesomeness. It is still in its infancy and primarily been written based on requests of users. If you have any additions you would like to see in the API, please file issues in this GitHub repository. Including a use case will help speed up implementation – if I see that it is going to be used for something cool I will be more likely to add it immediately.
+The osu! API is intended to allow the creation of third-party awesomeness. It is still in its infancy and has primarily been written based on requests of users. If you have any additions you would like to see in the API, please file issues in this GitHub repository. Including a use case will help speed up implementation – if I see that it is going to be used for something cool I will be more likely to add it immediately.
 
 ### Terms of Use
 
 Use the API for good. Don't overdo it. If in doubt, ask before (ab)using :). _this section may expand as necessary_.
 
-Current rate limit is set at an insanely high 1200 requests per minute, with burst capability of up to 200 beyond that. If you require more, you probably fall into the above category of abuse. If you are doing more than 60 requests a minute, you should probably give [peppy](mailto:pe@ppy.sh) a yell.
+The current rate limit is set at an insanely high 1200 requests per minute, with a burst capability of up to 200 beyond that. If you require more, you probably fall into the above category of abuse. If you are doing more than 60 requests a minute, you should probably give [peppy](mailto:pe@ppy.sh) a yell.
 
 ### Requesting Access
 
@@ -32,7 +32,7 @@ Retrieve general beatmap information.
 ###### URL
     /api/get_beatmaps
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `since` - return all beatmaps ranked or loved since this date. Must be a MySQL date. In UTC
 - `s` - specify a beatmapset_id to return metadata from.
 - `b` - specify a beatmap_id to return metadata from.
@@ -42,7 +42,7 @@ default behaviour is automatic recognition (may be problematic for usernames mad
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, maps of all modes are returned by default.
 - `a` - specify whether converted beatmaps are included (0 = not included, 1 = included). Only has an effect if `m` is chosen and not 0. Converted maps show their converted difficulty rating. Optional, default is 0.
 - `h` - the beatmap hash. It can be used, for instance, if you're trying to get what beatmap has a replay played in, as .osr replays only provide beatmap hashes (example of hash: a5b99395a42bd55bc5eb1d2411cbdf8b). Optional, by default all beatmaps are returned independently from the hash.
-- `limit` - amount of results. Optional, default and maximum are 500.
+- `limit` - the amount of results. Optional, default and maximum are 500.
 - `mods` - mods that applies to the beatmap requested. Optional, default is 0. (Refer to the Mods section below, note that requesting multiple mods is supported, but it should not contain any non-difficulty-increasing mods or the return value will be invalid.)
 
 ###### Response
@@ -60,7 +60,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
     "bpm"                  : "196",
     "creator"              : "RikiH_",
     "creator_id"           : "686209",
-    "difficultyrating"     : "5.744717597961426",   // The amount of stars the map would have ingame and on the website
+    "difficultyrating"     : "5.744717597961426",   // The number of stars the map would have in-game and on the website
     "diff_aim"             : "2.7706098556518555",
     "diff_speed"           : "2.9062750339508057",
     "diff_size"            : "4",                   // Circle size value (CS)
@@ -78,7 +78,7 @@ A JSON list containing all beatmaps (one per difficulty) matching criteria.
                                                     // md5 hash of the beatmap
     "mode"                 : "0",                   // game mode,
     "tags"                 : "kloyd flower roxas",  // Beatmap tags separated by spaces.
-    "favourite_count"      : "140",                 // Number of times the beatmap was favourited. (americans: notice the ou!)
+    "favourite_count"      : "140",                 // Number of times the beatmap was favourited. (Americans: notice the ou!)
     "rating"               : "9.44779",
     "playcount"            : "94637",               // Number of times the beatmap was played
     "passcount"            : "10599",               // Number of times the beatmap was passed, completed (the user didn't fail or retry)
@@ -116,7 +116,7 @@ Retrieve general user information.
 ###### URL
     /api/get_user
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `u` - specify a user_id or a username to return metadata from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
@@ -173,13 +173,13 @@ Retrieve information about the top 100 scores of a specified beatmap.
 ###### URL
     /api/get_scores
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `b` - specify a beatmap_id to return score information from **(required)**.
 - `u` - specify a user_id or a username to return score information for.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `mods` - specify a mod or mod combination (See the [bitwise enum](#mods))
 - `type` - specify if `u` is a user_id or a username. Use `string` for usernames or `id` for user_ids. Optional, default behaviour is automatic recognition (may be problematic for usernames made up of digits only).
-- `limit` - amount of results from the top (range between 1 and 100 - defaults to 50).
+- `limit` - the number of results from the top (range between 1 and 100 - defaults to 50).
 
 ###### Response
 
@@ -218,7 +218,7 @@ Get the top scores for the specified user.
     /api/get_user_best
 
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `u` - specify a user_id or a username to return best scores from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `limit` - amount of results (range between 1 and 100 - defaults to 10).
@@ -261,7 +261,7 @@ Gets the user's ten most recent plays over the last 24 hours.
 ###### URL
     /api/get_user_recent
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `u` - specify a user_id or a username to return recent plays from **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, default value is 0.
 - `limit` - amount of results (range between 1 and 50 - defaults to 10).
@@ -295,16 +295,16 @@ A JSON list containing the user's ten most recent songs played.
 ### /api/get_match
 
 ##### Overview
-Retrieve information about multiplayer match.
+Retrieve information about a multiplayer match.
 
 ###### URL
     /api/get_match
 ###### Parameters
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `mp` - match id to get information from **(required)**.
 
 ###### Response
-A JSON object containing match information, and player's result.
+A JSON object containing match information, and the player's result.
 
 ```javascript
 {
@@ -338,7 +338,7 @@ A JSON object containing match information, and player's result.
             "countgeki"     : "67",
             "countkatu"     : "9",
             "perfect"       : "0",        // full combo
-            "pass"          : "1",        // if player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
+            "pass"          : "1",        // if the player failed at the end of the map it is 0, otherwise (pass or revive) it is 1
             "enabled_mods"  : null
         },{ ... }  ...]
     }, { ... },  ...]
@@ -363,7 +363,7 @@ As this is quite a load-heavy request, it has special rules about rate limiting.
 
 ##### Parameters
 
-- `k` - api key **(required)**.
+- `k` - API key **(required)**.
 - `b` - the beatmap ID (not beatmap set ID!) in which the replay was played **(required)**.
 - `u` - the user that has played the beatmap **(required)**.
 - `m` - the mode the score was played in.
@@ -437,6 +437,6 @@ enum Mods
 | `osu://mp/<int mpID>/[<string password>]`               | Link to a multiplayer match. mpID is an ID to a multiplayer match (does not work with the API call `/api/get_match`!), while password is the password to the multiplayer lobby (if it has one, that is).                                                                                                                                                                                                                                                               |
 | `osu://edit/<xx:xx:xxx>[ (x,x,x,x...)]` | `x` is an integer from 0 to 9. `xx:xx:xxx` represents the position in time of a song, while `(x,x,x,x...)` represents the selected hit objects such as sliders, circles, and spinners. This link is added automatically in mods such as [this one](https://osu.ppy.sh/forum/p/3749275) when `xx:xx:xxx (x,x,x,x...)` is written. The numbers aren't typically written by hand. Usually, modders select a few notes from the in-game editor and use ctrl+c to copy `xx:xx:xxx (x,x,x,x...)` to the clipboard. |
 | `osu://chan/#<string ChanName>`                 | Link to a channel in the osu! chat. (e.g. osu://chan/#italian). When clicked, the channel is automatically opened in osu!. If you want to do a sort of integration of your tool, you can change it with an irc link to cho.ppy.sh on channel ChanName, although it will require authentication with a password that can be obtained [going to this page](https://osu.ppy.sh/p/irc).                                                                                                              |
-| `osu://dl/<int mapsetID>`                    | Link to an osu!direct download. osu!direct is a [supporter](https://osu.ppy.sh/p/support)-only feature. You can get data of the beatmap by doing an api request (/api/get_beatmap?k=&s=). `osu://s/<int mapsetID>` does the same thing. If you don't have supporter, it opens the mapset page (`https://osu.ppy.sh/s/<int mapsetID>`)                                                                                                              |
+| `osu://dl/<int mapsetID>`                    | Link to an osu!direct download. osu!direct is a [supporter](https://osu.ppy.sh/p/support)-only feature. You can get data of the beatmap by doing an API request (/api/get_beatmap?k=&s=). `osu://s/<int mapsetID>` does the same thing. If you don't have supporter, it opens the mapset page (`https://osu.ppy.sh/s/<int mapsetID>`)                                                                                                              |
 | `osu://b/<int mapID>`                    | Same as `osu://s/<int mapID>`, but uses mapID. Similarly, redirects to map page (`https://osu.ppy.sh/b/<int mapID>`) if you don't have supporter                                                                                                                                                                                                                                                                                                              |
 | `osu://spectate/<String username or int userid>`   | Starts spectating the user with the given name or id.
