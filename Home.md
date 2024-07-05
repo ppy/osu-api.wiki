@@ -161,7 +161,7 @@ A JSON list containing user information.
 ### User profile image
 
 ###### URL
-    http://s.ppy.sh/a/user_id
+    https://a.ppy.sh/user_id
 
 ## Scores
 
